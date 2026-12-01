@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+# Fake wsl.exe for tests: "wsl -d <distro> -u root -- <cmd> [args]" runs <cmd> with the fake Kali tools on PATH.
+import os, sys
+a = sys.argv[1:]
+sep = "--exec" if "--exec" in a else "--"
+cmd = a[a.index(sep) + 1:]
+here = os.path.dirname(os.path.abspath(__file__))
+env = dict(os.environ, PATH=os.path.join(here, "..", "fake_tools") + os.pathsep + os.environ.get("PATH", ""))
+os.execvpe(cmd[0], cmd, env)

@@ -1,0 +1,34 @@
+192.168.10.21 - - [27/Nov/2026:09:02:11 +0530] "GET / HTTP/1.1" 200 5320 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"
+192.168.10.21 - - [27/Nov/2026:09:02:12 +0530] "GET /css/style.css HTTP/1.1" 200 1840 "http://intranet.acme.local/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"
+192.168.10.34 - - [27/Nov/2026:09:05:47 +0530] "POST /login.php HTTP/1.1" 302 0 "http://intranet.acme.local/login.php" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) Safari/605.1"
+192.168.10.34 - - [27/Nov/2026:09:05:48 +0530] "GET /dashboard.php HTTP/1.1" 200 8812 "http://intranet.acme.local/login.php" "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) Safari/605.1"
+203.0.113.45 - - [27/Nov/2026:10:14:02 +0530] "GET / HTTP/1.1" 200 5320 "-" "Mozilla/5.00 (Nikto/2.5.0) (Evasions:None) (Test:Port Check)"
+203.0.113.45 - - [27/Nov/2026:10:14:03 +0530] "GET /admin/ HTTP/1.1" 403 199 "-" "Mozilla/5.00 (Nikto/2.5.0) (Evasions:None) (Test:000010)"
+203.0.113.45 - - [27/Nov/2026:10:14:05 +0530] "GET /.env HTTP/1.1" 404 196 "-" "Mozilla/5.00 (Nikto/2.5.0) (Evasions:None) (Test:000231)"
+203.0.113.45 - - [27/Nov/2026:10:14:06 +0530] "GET /.git/config HTTP/1.1" 404 196 "-" "Mozilla/5.00 (Nikto/2.5.0) (Evasions:None) (Test:000232)"
+198.51.100.77 - - [27/Nov/2026:10:31:40 +0530] "GET /products.php?id=1%27%20OR%20%271%27=%271 HTTP/1.1" 200 4410 "-" "sqlmap/1.8.2#stable (https://sqlmap.org)"
+198.51.100.77 - - [27/Nov/2026:10:31:44 +0530] "GET /products.php?id=1%20UNION%20SELECT%20username,password%20FROM%20users HTTP/1.1" 500 612 "-" "sqlmap/1.8.2#stable (https://sqlmap.org)"
+198.51.100.77 - - [27/Nov/2026:10:31:49 +0530] "GET /products.php?id=1%20AND%20sleep(5) HTTP/1.1" 200 4410 "-" "sqlmap/1.8.2#stable (https://sqlmap.org)"
+198.51.100.90 - - [27/Nov/2026:11:02:15 +0530] "GET /search.php?q=%3Cscript%3Ealert(document.cookie)%3C/script%3E HTTP/1.1" 200 3022 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0"
+198.51.100.90 - - [27/Nov/2026:11:03:01 +0530] "GET /download.php?file=../../../../etc/passwd HTTP/1.1" 200 1530 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0"
+198.51.100.90 - - [27/Nov/2026:11:03:30 +0530] "GET /download.php?file=..%2f..%2f..%2fwindows%2fwin.ini HTTP/1.1" 404 196 "-" "Mozilla/5.0 (X11; Linux x86_64) Firefox/128.0"
+198.51.100.90 - - [27/Nov/2026:11:04:12 +0530] "GET /ping.php?host=8.8.8.8;whoami HTTP/1.1" 200 712 "-" "curl/8.5.0"
+198.51.100.90 - - [27/Nov/2026:11:05:55 +0530] "POST /uploads/shell.php?cmd=dir HTTP/1.1" 200 88 "-" "curl/8.5.0"
+192.168.10.21 - - [27/Nov/2026:11:20:09 +0530] "GET /reports/q3.pdf HTTP/1.1" 200 482113 "http://intranet.acme.local/dashboard.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"
+Nov 27 12:10:01 acme-web01 sshd[2211]: Failed password for root from 45.155.205.33 port 51022 ssh2
+Nov 27 12:10:04 acme-web01 sshd[2211]: Failed password for root from 45.155.205.33 port 51022 ssh2
+Nov 27 12:10:07 acme-web01 sshd[2213]: Failed password for invalid user admin from 45.155.205.33 port 51040 ssh2
+Nov 27 12:10:10 acme-web01 sshd[2213]: Failed password for invalid user oracle from 45.155.205.33 port 51040 ssh2
+Nov 27 12:10:13 acme-web01 sshd[2215]: Failed password for root from 45.155.205.33 port 51066 ssh2
+Nov 27 12:10:16 acme-web01 sshd[2215]: Failed password for root from 45.155.205.33 port 51066 ssh2
+Nov 27 12:10:19 acme-web01 sshd[2217]: Invalid user test from 45.155.205.33 port 51090
+Nov 27 12:11:02 acme-web01 sshd[2230]: Accepted password for root from 45.155.205.33 port 51120 ssh2
+Nov 27 12:14:40 acme-web01 sudo:   intern1 : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/intern1 ; USER=root ; COMMAND=/bin/cat /etc/shadow
+Nov 27 12:16:05 acme-web01 useradd[2301]: new user: name=backupsvc, UID=1005, GID=1005, home=/home/backupsvc, shell=/bin/bash
+Nov 27 12:16:09 acme-web01 usermod[2305]: add 'backupsvc' to group 'sudo'
+Nov 27 12:20:33 acme-fw01 kernel: [UFW BLOCK] IN=eth0 OUT= SRC=185.220.101.4 DST=192.168.10.5 PROTO=TCP SPT=40112 DPT=3389
+Nov 27 12:25:00 acme-dc01 Security: EventID=4625 An account failed to log on. Account Name: hr.manager Source Network Address: 192.168.10.88
+Nov 27 12:26:14 acme-dc01 Security: EventID=4720 A user account was created. New Account: tempadmin
+Nov 27 12:26:20 acme-dc01 Security: EventID=4732 A member was added to a security-enabled local group. Group: Administrators Member: tempadmin
+Nov 27 12:40:51 acme-dc01 Security: EventID=1102 The audit log was cleared. Subject: tempadmin
+Nov 27 12:45:10 acme-app01 payroll[880]: CRITICAL database connection lost - payroll service stopped

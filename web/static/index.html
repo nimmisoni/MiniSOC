@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MiniSOC - Mini Security Operations Center</title>
+<link rel="stylesheet" href="/static/app.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 8 5 13 12 15 7-2 12-7 12-15V7z' fill='%2306b6d4'/%3E%3C/svg%3E">
+</head>
+<body>
+<div id="login" class="login hidden">
+  <form class="login-card" id="login-form" autocomplete="on">
+    <svg viewBox="0 0 32 32" class="logo-big"><path d="M16 2 4 7v8c0 8 5 13 12 15 7-2 12-7 12-15V7z"/></svg>
+    <h1>MiniSOC</h1>
+    <p class="muted" id="login-sub">Analyst sign-in</p>
+    <input id="l-user" placeholder="Username" autocomplete="username" required>
+    <input id="l-pass" type="password" placeholder="Password (min 8 characters)" autocomplete="current-password" required>
+    <input id="l-pass2" type="password" placeholder="Confirm password" class="hidden" autocomplete="new-password">
+    <div id="login-msg" class="err"></div>
+    <button class="btn primary wide" id="login-btn">Sign in</button>
+  </form>
+</div>
+
+<div id="shell" class="shell hidden">
+  <aside class="sidebar">
+    <div class="brand"><svg viewBox="0 0 32 32" class="logo"><path d="M16 2 4 7v8c0 8 5 13 12 15 7-2 12-7 12-15V7z"/></svg>
+      <div><b>MiniSOC</b><small>Security Operations Center</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div id="badge" class="badge-alert"></div>
+      <div id="who" class="muted small"></div>
+      <button class="btn danger wide" id="logout">&#x23FB; Exit / Sign out</button>
+      <div class="muted small center" id="ver"></div>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar"><div><h2 id="page-title"></h2><span id="page-sub" class="muted"></span></div>
+      <div class="top-right" id="page-actions"></div></header>
+    <section id="page" class="page"></section>
+    <footer class="statusbar"><span id="status">Ready</span><span class="grow"></span>
+      <span id="ind-net" class="ind">&#9679; Network: off</span><span id="ind-logs" class="ind">&#9679; Logs: off</span>
+      <span id="ind-tools" class="ind">Tools: ...</span><span id="clock"></span></footer>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-card"><h3 id="modal-title"></h3><div id="modal-body"></div>
+  <div class="modal-actions"><button class="btn" id="modal-cancel">Cancel</button><button class="btn primary" id="modal-ok">OK</button></div></div></div>
+<div id="toasts"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

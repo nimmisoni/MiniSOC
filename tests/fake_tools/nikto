@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+import sys
+if "-Version" in sys.argv: print("Nikto 2.5.0"); sys.exit(0)
+print("- Nikto v2.5.0\n---------------------------------------------------------------------------")
+print("+ Target IP:          192.168.56.20\n+ Target Hostname:    target.lab\n+ Target Port:        80\n+ Start Time:         2026-11-26 10:00:00")
+print("+ Server: Apache/2.4.29 (Ubuntu)")
+print("+ /: The anti-clickjacking X-Frame-Options header is not present. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options")
+print("+ Apache/2.4.29 appears to be outdated (current is at least Apache/2.4.58).")
+print("+ /phpmyadmin/: phpMyAdmin directory found.")
+print("+ /config.php: PHP Config file may contain database IDs and passwords.")
+print("+ OSVDB-3233: /icons/README: Apache default file found.")
+print("+ 8102 requests: 0 error(s) and 5 item(s) reported on remote host")

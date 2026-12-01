@@ -1,0 +1,9 @@
+#!/usr/bin/env python3
+import sys
+a=sys.argv[1:]
+if "-v" in a: print("TShark (Wireshark) 4.2.2."); sys.exit(0)
+if "-D" in a: print("1. eth0\n2. any\n3. lo (Loopback)"); sys.exit(0)
+if "-r" in a:
+    print("1\t1700000000.0\t10.0.0.1\t10.0.0.2\t\t\teth:ethertype:ip:tcp\t60\t1234\t4444\t\t\t0x0002\t\t\t\t\t\t\t\t\t\t\t")
+    print("2\t1700000000.1\t10.0.0.1\t8.8.8.8\t\t\teth:ethertype:ip:udp:dns\t80\t\t\t5353\t53\t\texample.com\t\t\t\t\t\t\t\t\t\t")
+    sys.exit(0)

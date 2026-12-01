@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import sys, json
+if "-version" in sys.argv: print("Nuclei Engine Version: v3.3.0", file=sys.stderr); sys.exit(0)
+url=sys.argv[sys.argv.index("-u")+1]
+for sev,name,tid in [("high","Apache Struts RCE","CVE-2017-5638"),("medium","Git Config Disclosure","git-config"),("info","Apache Detect","apache-detect")]:
+    print(json.dumps({"template-id":tid,"type":"http","matched-at":url+"/x","info":{"name":name,"severity":sev,"description":"test","reference":["https://example.org"],"classification":{"cve-id":[tid] if tid.startswith("CVE") else []}}}))

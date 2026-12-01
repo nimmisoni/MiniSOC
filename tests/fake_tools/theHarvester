@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import sys, json
+if "-h" in sys.argv: print("theHarvester 4.6.0"); sys.exit(0)
+base=sys.argv[sys.argv.index("-f")+1]; d=sys.argv[sys.argv.index("-d")+1]
+print("[*] Target:", d)
+json.dump({"emails":[f"info@{d}",f"hr@{d}"],"hosts":[f"www.{d}",f"mail.{d}:1.2.3.4"],"ips":["1.2.3.4"],"asns":["AS13335"]},open(base+".json","w"))

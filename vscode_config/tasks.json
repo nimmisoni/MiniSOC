@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "MiniSOC: install dependencies",
+      "type": "shell",
+      "windows": {"command": "${workspaceFolder}\\SETUP_AND_RUN.bat install"},
+      "linux": {"command": "test -x venv/bin/python || python3 -m venv venv; venv/bin/python -m pip install -r requirements.txt"},
+      "osx": {"command": "test -x venv/bin/python || python3 -m venv venv; venv/bin/python -m pip install -r requirements.txt"},
+      "problemMatcher": []
+    }
+  ]
+}

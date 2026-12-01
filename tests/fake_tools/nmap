@@ -1,0 +1,22 @@
+#!/usr/bin/env python3
+# Fake nmap used by the automated tests (emulates -oX output)
+import sys, time
+args = sys.argv[1:]
+if "--version" in args:
+    print("Nmap version 7.95 ( https://nmap.org )"); sys.exit(0)
+xml = args[args.index("-oX") + 1]
+target = args[-1]
+print(f"Starting Nmap 7.95 at now\nScanning {target} [1000 ports]"); sys.stdout.flush()
+time.sleep(0.3)
+print("Discovered open port 22/tcp on 192.168.56.20\nDiscovered open port 445/tcp on 192.168.56.20")
+open(xml, "w").write(f"""<?xml version="1.0"?><nmaprun args="nmap {' '.join(args)}">
+<host><status state="up" reason="syn-ack"/><address addr="192.168.56.20" addrtype="ipv4"/>
+<address addr="08:00:27:BB:BB:BB" addrtype="mac" vendor="Oracle VirtualBox"/>
+<hostnames><hostname name="target.lab" type="PTR"/></hostnames>
+<ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack"/><service name="ssh" product="OpenSSH" version="9.6p1" extrainfo="Ubuntu"/></port>
+<port protocol="tcp" portid="445"><state state="open" reason="syn-ack"/><service name="microsoft-ds" product="Samba smbd" version="4.6.2"/></port>
+<port protocol="tcp" portid="23"><state state="open" reason="syn-ack"/><service name="telnet"/></port>
+<port protocol="tcp" portid="8080"><state state="closed" reason="reset"/><service name="http-proxy"/></port></ports>
+<os><osmatch name="Linux 5.0 - 5.14" accuracy="96"/></os></host>
+<runstats><finished elapsed="1.2" summary="Nmap done: 1 IP address (1 host up)"/><hosts up="1" down="0" total="1"/></runstats></nmaprun>""")
+print("Nmap done: 1 IP address (1 host up) scanned in 1.2 seconds")

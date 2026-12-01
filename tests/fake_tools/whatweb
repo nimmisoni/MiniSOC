@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+import sys, json
+if "--version" in sys.argv: print("WhatWeb version 0.5.5"); sys.exit(0)
+out=[a.split("=",1)[1] for a in sys.argv if a.startswith("--log-json=")][0]
+url=sys.argv[-1]
+print(f"{url} [200 OK] Apache[2.4.29], PHP[7.2.24], Title[Test Site], WordPress[5.8]")
+json.dump([{"target":url,"http_status":200,"plugins":{"Apache":{"version":["2.4.29"]},"PHP":{"version":["7.2.24"]},"WordPress":{"version":["5.8"]},"Title":{"string":["Test Site"]}}}],open(out,"w"))

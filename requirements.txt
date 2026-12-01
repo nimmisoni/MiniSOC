@@ -1,0 +1,29 @@
+# MiniSOC - Python dependencies (Python 3.10+, 3.12 recommended)
+# Install:  pip install -r requirements.txt
+# (Kali/Debian with system Python: use a venv, see README)
+
+# Web interface (default, http://127.0.0.1:5000)
+flask>=3.0.0
+waitress>=3.0.0
+
+# Desktop GUI (python main.py --desktop)
+customtkinter>=5.2.0
+Pillow>=10.0.0
+
+# Core
+psutil>=5.9.0
+requests>=2.31.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+reportlab>=4.0.0
+watchdog>=3.0.0
+schedule>=1.2.0
+
+# Network / security
+scapy>=2.5.0
+python-nmap>=0.7.1
+dnspython>=2.4.0
+python-whois>=0.9.0
+
+# Optional: IP geolocation with a local MaxMind GeoLite2 database
+geoip2>=4.7.0

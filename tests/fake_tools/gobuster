@@ -1,0 +1,7 @@
+#!/usr/bin/env python3
+import sys
+if sys.argv[1:2]==["version"]: print("3.6"); sys.exit(0)
+print("/admin                (Status: 301) [Size: 312] [--> http://target.lab/admin/]")
+print("/.git/HEAD            (Status: 200) [Size: 23]")
+print("/images               (Status: 301) [Size: 313]")
+print("/server-status        (Status: 403) [Size: 277]")
