@@ -1,0 +1,9 @@
+2026-11-26 10:01:12 EventID=4625 An account failed to log on. Account Name: Administrator Source Network Address: 10.0.0.66
+2026-11-26 10:01:12 EventID=4625 An account failed to log on. Account Name: Administrator Source Network Address: 10.0.0.66
+2026-11-26 10:01:12 EventID=4625 An account failed to log on. Account Name: Administrator Source Network Address: 10.0.0.66
+2026-11-26 10:01:12 EventID=4625 An account failed to log on. Account Name: Administrator Source Network Address: 10.0.0.66
+2026-11-26 10:01:12 EventID=4625 An account failed to log on. Account Name: Administrator Source Network Address: 10.0.0.66
+2026-11-26 10:01:12 EventID=4625 An account failed to log on. Account Name: Administrator Source Network Address: 10.0.0.66
+2026-11-26 10:03:40 EventID=4720 A user account was created. Account Name: svc_update
+2026-11-26 10:04:02 EventID=4732 A member was added to a security-enabled local group. Group: Administrators
+2026-11-26 10:05:10 EventID=1102 The audit log was cleared. Account Name: svc_update

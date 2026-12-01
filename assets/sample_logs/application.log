@@ -1,0 +1,4 @@
+2026-11-26 11:00:00 INFO  app started
+2026-11-26 11:00:05 ERROR database connection refused
+2026-11-26 11:00:09 CRITICAL payment service unavailable
+2026-11-26 11:01:00 INFO request served

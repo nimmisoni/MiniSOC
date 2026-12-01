@@ -1,0 +1,27 @@
+Nov 26 09:00:03 kali sshd[1201]: Accepted publickey for analyst from 192.168.56.10 port 51022 ssh2
+Nov 26 09:00:07 kali sshd[1300]: Failed password for invalid user admin from 203.0.113.45 port 40000 ssh2
+Nov 26 09:00:08 kali sshd[1301]: Failed password for root from 203.0.113.45 port 40001 ssh2
+Nov 26 09:00:09 kali sshd[1302]: Failed password for invalid user ubuntu from 203.0.113.45 port 40002 ssh2
+Nov 26 09:00:10 kali sshd[1303]: Failed password for invalid user test from 203.0.113.45 port 40003 ssh2
+Nov 26 09:00:12 kali sshd[1304]: Failed password for invalid user ubuntu from 203.0.113.45 port 40004 ssh2
+Nov 26 09:00:13 kali sshd[1305]: Failed password for root from 203.0.113.45 port 40005 ssh2
+Nov 26 09:00:17 kali sshd[1306]: Failed password for invalid user oracle from 203.0.113.45 port 40006 ssh2
+Nov 26 09:00:19 kali sshd[1307]: Failed password for root from 203.0.113.45 port 40007 ssh2
+Nov 26 09:00:23 kali sshd[1308]: Failed password for root from 203.0.113.45 port 40008 ssh2
+Nov 26 09:00:24 kali sshd[1309]: Failed password for root from 203.0.113.45 port 40009 ssh2
+Nov 26 09:00:25 kali sshd[1310]: Failed password for invalid user admin from 203.0.113.45 port 40010 ssh2
+Nov 26 09:00:29 kali sshd[1311]: Failed password for invalid user ubuntu from 203.0.113.45 port 40011 ssh2
+Nov 26 09:00:30 kali sshd[1400]: Invalid user deploy from 198.51.100.23 port 55110
+Nov 26 09:00:32 kali sshd[1410]: Failed password for invalid user guest from 198.51.100.23 port 55111 ssh2
+Nov 26 09:00:33 kali sshd[1411]: Failed password for invalid user guest from 198.51.100.23 port 55112 ssh2
+Nov 26 09:00:35 kali sshd[1412]: Failed password for invalid user guest from 198.51.100.23 port 55113 ssh2
+Nov 26 09:00:38 kali sshd[1413]: Failed password for invalid user guest from 198.51.100.23 port 55114 ssh2
+Nov 26 09:00:42 kali sshd[1414]: Failed password for invalid user guest from 198.51.100.23 port 55115 ssh2
+Nov 26 09:00:44 kali sshd[1415]: Failed password for invalid user guest from 198.51.100.23 port 55116 ssh2
+Nov 26 09:00:45 kali sudo: pam_unix(sudo:auth): authentication failure; logname=bob uid=1001 euid=0 tty=/dev/pts/1 ruser=bob rhost=  user=bob
+Nov 26 09:00:48 kali sudo:      bob : user NOT in sudoers ; TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/bin/bash
+Nov 26 09:00:50 kali useradd[2001]: new user: name=backdoor, UID=1337, GID=1337, home=/home/backdoor, shell=/bin/bash
+Nov 26 09:00:51 kali usermod[2002]: add 'backdoor' to group 'sudo'
+Nov 26 09:00:53 kali sshd[2100]: Accepted password for root from 203.0.113.45 port 41999 ssh2
+Nov 26 09:00:56 kali kernel: [UFW BLOCK] IN=eth0 OUT= SRC=45.33.32.156 DST=192.168.56.101 PROTO=TCP SPT=44321 DPT=23
+Nov 26 09:00:57 kali CRON[2200]: pam_unix(cron:session): session opened for user root
